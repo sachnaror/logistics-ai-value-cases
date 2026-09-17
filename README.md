@@ -2,9 +2,9 @@
 
 ## What is this project?
 
-This repository captures three candidate artificial intelligence (AI) use cases for logistics operations.
+We captured 3 use cases for logistics operations.
 Each addresses a practical business problem and could later become a proof of concept (POC) or a feature in an existing logistics platform.
-These are proposals for discussion, not implemented or committed client solutions.
+These are proposals for discussion, not implemented or committed solutions.
 
 ## Why are we doing this?
 
@@ -12,7 +12,7 @@ The goal is to identify where AI can reduce operational effort, improve delivery
 
 ## How should these ideas be used?
 
-Use these documents for internal review, client discovery discussions, feasibility analysis, POC selection, and future application development.
+These docs are intended for internal review, discovery discussions, feasibility analysis, POC selection, and future application development.
 
 Generative AI (GenAI) helps understand documents and free text, combine context, and draft recommendations. Deterministic rules handle calculations; existing logistics systems remain the source of operational records.
 
@@ -24,7 +24,7 @@ Generative AI (GenAI) helps understand documents and free text, combine context,
 
 Ratings are qualitative screening judgments, not measured results. Return on investment (ROI) depends on actual volumes, evidence, costs, and adoption. POC feasibility assumes a narrow scope and accessible sample data.
 
-*PCF relevance is a discovery hypothesis based on the supplied discussion context. Confirm workflows, systems, data access, and pain points with PCF; these ratings do not establish client needs or capabilities.*
+*Relevance is a discovery hypothesis based on the supplied discussion context. Confirm workflows, systems, data access, and pain points with PCF; these ratings do not establish client needs or capabilities.*
 
 ## Three different types of value
 
