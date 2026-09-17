@@ -52,4 +52,6 @@ Compare similar exceptions before and during a reviewed pilot:
 - Confirmed SLA penalties and failed deliveries/redeliveries avoided.
 - Share of eligible low-risk exceptions resolved automatically, including reopened cases.
 
-Estimate labor capacity value as **measured hours released × agreed hourly cost**. Add separately supported avoided costs, then subtract implementation and operating costs. Capacity released becomes cash savings only when actual spending falls. Do not attribute every delivery improvement to the assistant.
+Estimate labor capacity value as **measured hours released × agreed hourly cost**. Add separately supported avoided costs, then subtract implementation and operating costs.
+
+Capacity released becomes cash savings only when actual spending falls. Do not attribute every delivery improvement to the assistant.
